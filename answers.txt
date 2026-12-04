@@ -1,0 +1,6 @@
+files: 8
+errors_5xx: 136
+top_ips: 192.168.8.223=227, 10.3.3.115=206, 192.168.2.152=196
+busiest_hour: 11
+broken: 8
+broken_files: access 2026-11-03 (نسخه‌ی دوم).log, access-2026-11-01.log, access-2026-11-03.log, access-2026-11-05.log
