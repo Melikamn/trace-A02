@@ -1,1 +1,2 @@
-version B
+version A and version B
+
